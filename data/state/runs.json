@@ -271,222 +271,12 @@
   },
   {
     "command": "harvest",
-    "errors": [],
+    "errorCount": 0,
+    "journalCount": 42,
     "newCount": 471,
-    "perJournal": {
-      "Annu Rev Immunol": {
-        "error": null,
-        "found": 1,
-        "new": 1
-      },
-      "Antiviral Res": {
-        "error": null,
-        "found": 2,
-        "new": 2
-      },
-      "Cancer Cell": {
-        "error": null,
-        "found": 3,
-        "new": 1
-      },
-      "Cancer Res": {
-        "error": null,
-        "found": 4,
-        "new": 4
-      },
-      "Cell": {
-        "error": null,
-        "found": 6,
-        "new": 6
-      },
-      "Cell Discov": {
-        "error": null,
-        "found": 0,
-        "new": 0
-      },
-      "Cell Host Microbe": {
-        "error": null,
-        "found": 1,
-        "new": 1
-      },
-      "Clin Cancer Res": {
-        "error": null,
-        "found": 12,
-        "new": 12
-      },
-      "Curr Opin Virol": {
-        "error": null,
-        "found": 3,
-        "new": 2
-      },
-      "Front Cell Infect Microbiol": {
-        "error": null,
-        "found": 6,
-        "new": 4
-      },
-      "Front Immunol": {
-        "error": null,
-        "found": 204,
-        "new": 171
-      },
-      "Front Microbiol": {
-        "error": null,
-        "found": 13,
-        "new": 8
-      },
-      "Hum Vaccin Immunother": {
-        "error": null,
-        "found": 7,
-        "new": 7
-      },
-      "Immunity": {
-        "error": null,
-        "found": 3,
-        "new": 2
-      },
-      "J Clin Oncol": {
-        "error": null,
-        "found": 6,
-        "new": 6
-      },
-      "J Control Release": {
-        "error": null,
-        "found": 11,
-        "new": 8
-      },
-      "J Virol": {
-        "error": null,
-        "found": 15,
-        "new": 15
-      },
-      "Lancet": {
-        "error": null,
-        "found": 5,
-        "new": 4
-      },
-      "Lancet Oncol": {
-        "error": null,
-        "found": 6,
-        "new": 6
-      },
-      "N Engl J Med": {
-        "error": null,
-        "found": 3,
-        "new": 3
-      },
-      "NPJ Vaccines": {
-        "error": null,
-        "found": 11,
-        "new": 11
-      },
-      "Nat Commun": {
-        "error": null,
-        "found": 80,
-        "new": 74
-      },
-      "Nat Immunol": {
-        "error": null,
-        "found": 7,
-        "new": 6
-      },
-      "Nat Med": {
-        "error": null,
-        "found": 4,
-        "new": 4
-      },
-      "Nat Microbiol": {
-        "error": null,
-        "found": 1,
-        "new": 1
-      },
-      "Nat Rev Cancer": {
-        "error": null,
-        "found": 1,
-        "new": 0
-      },
-      "Nat Rev Immunol": {
-        "error": null,
-        "found": 3,
-        "new": 2
-      },
-      "Nat Rev Microbiol": {
-        "error": null,
-        "found": 1,
-        "new": 1
-      },
-      "Nat Struct Mol Biol": {
-        "error": null,
-        "found": 3,
-        "new": 3
-      },
-      "Nature": {
-        "error": null,
-        "found": 21,
-        "new": 21
-      },
-      "PLoS Pathog": {
-        "error": null,
-        "found": 11,
-        "new": 11
-      },
-      "Rev Med Virol": {
-        "error": null,
-        "found": 1,
-        "new": 1
-      },
-      "Sci Adv": {
-        "error": null,
-        "found": 34,
-        "new": 34
-      },
-      "Sci Immunol": {
-        "error": null,
-        "found": 3,
-        "new": 3
-      },
-      "Sci Rep": {
-        "error": null,
-        "found": 2,
-        "new": 2
-      },
-      "Science": {
-        "error": null,
-        "found": 2,
-        "new": 2
-      },
-      "Vaccine": {
-        "error": null,
-        "found": 21,
-        "new": 12
-      },
-      "Virol Sin": {
-        "error": null,
-        "found": 13,
-        "new": 7
-      },
-      "Virology": {
-        "error": null,
-        "found": 9,
-        "new": 5
-      },
-      "Virus Evol": {
-        "error": null,
-        "found": 5,
-        "new": 3
-      },
-      "Viruses": {
-        "error": null,
-        "found": 0,
-        "new": 0
-      },
-      "mBio": {
-        "error": null,
-        "found": 5,
-        "new": 5
-      }
-    },
     "timestamp": "2026-11-22T20:59:31Z",
-    "windowDays": 8
+    "windowDays": 8,
+    "zeroHitJournalCount": 2
   },
   {
     "command": "harvest",
@@ -924,6 +714,225 @@
       }
     },
     "timestamp": "2026-11-29T22:06:43Z",
+    "windowDays": 8
+  },
+  {
+    "command": "harvest",
+    "errors": [],
+    "newCount": 516,
+    "perJournal": {
+      "Annu Rev Immunol": {
+        "error": null,
+        "found": 0,
+        "new": 0
+      },
+      "Antiviral Res": {
+        "error": null,
+        "found": 5,
+        "new": 5
+      },
+      "Cancer Cell": {
+        "error": null,
+        "found": 3,
+        "new": 3
+      },
+      "Cancer Res": {
+        "error": null,
+        "found": 11,
+        "new": 11
+      },
+      "Cell": {
+        "error": null,
+        "found": 4,
+        "new": 4
+      },
+      "Cell Discov": {
+        "error": null,
+        "found": 0,
+        "new": 0
+      },
+      "Cell Host Microbe": {
+        "error": null,
+        "found": 0,
+        "new": 0
+      },
+      "Clin Cancer Res": {
+        "error": null,
+        "found": 7,
+        "new": 7
+      },
+      "Curr Opin Virol": {
+        "error": null,
+        "found": 1,
+        "new": 1
+      },
+      "Front Cell Infect Microbiol": {
+        "error": null,
+        "found": 21,
+        "new": 15
+      },
+      "Front Immunol": {
+        "error": null,
+        "found": 241,
+        "new": 181
+      },
+      "Front Microbiol": {
+        "error": null,
+        "found": 12,
+        "new": 9
+      },
+      "Hum Vaccin Immunother": {
+        "error": null,
+        "found": 5,
+        "new": 5
+      },
+      "Immunity": {
+        "error": null,
+        "found": 2,
+        "new": 2
+      },
+      "J Clin Oncol": {
+        "error": null,
+        "found": 8,
+        "new": 8
+      },
+      "J Control Release": {
+        "error": null,
+        "found": 17,
+        "new": 17
+      },
+      "J Virol": {
+        "error": null,
+        "found": 16,
+        "new": 16
+      },
+      "Lancet": {
+        "error": null,
+        "found": 8,
+        "new": 8
+      },
+      "Lancet Oncol": {
+        "error": null,
+        "found": 12,
+        "new": 12
+      },
+      "N Engl J Med": {
+        "error": null,
+        "found": 8,
+        "new": 8
+      },
+      "NPJ Vaccines": {
+        "error": null,
+        "found": 6,
+        "new": 6
+      },
+      "Nat Commun": {
+        "error": null,
+        "found": 59,
+        "new": 57
+      },
+      "Nat Immunol": {
+        "error": null,
+        "found": 1,
+        "new": 0
+      },
+      "Nat Med": {
+        "error": null,
+        "found": 4,
+        "new": 4
+      },
+      "Nat Microbiol": {
+        "error": null,
+        "found": 0,
+        "new": 0
+      },
+      "Nat Rev Cancer": {
+        "error": null,
+        "found": 2,
+        "new": 1
+      },
+      "Nat Rev Immunol": {
+        "error": null,
+        "found": 2,
+        "new": 1
+      },
+      "Nat Rev Microbiol": {
+        "error": null,
+        "found": 1,
+        "new": 0
+      },
+      "Nat Struct Mol Biol": {
+        "error": null,
+        "found": 4,
+        "new": 3
+      },
+      "Nature": {
+        "error": null,
+        "found": 12,
+        "new": 11
+      },
+      "PLoS Pathog": {
+        "error": null,
+        "found": 13,
+        "new": 13
+      },
+      "Rev Med Virol": {
+        "error": null,
+        "found": 4,
+        "new": 4
+      },
+      "Sci Adv": {
+        "error": null,
+        "found": 25,
+        "new": 25
+      },
+      "Sci Immunol": {
+        "error": null,
+        "found": 4,
+        "new": 4
+      },
+      "Sci Rep": {
+        "error": null,
+        "found": 21,
+        "new": 21
+      },
+      "Science": {
+        "error": null,
+        "found": 7,
+        "new": 7
+      },
+      "Vaccine": {
+        "error": null,
+        "found": 41,
+        "new": 36
+      },
+      "Virol Sin": {
+        "error": null,
+        "found": 1,
+        "new": 1
+      },
+      "Virology": {
+        "error": null,
+        "found": 6,
+        "new": 6
+      },
+      "Virus Evol": {
+        "error": null,
+        "found": 0,
+        "new": 0
+      },
+      "Viruses": {
+        "error": null,
+        "found": 1,
+        "new": 1
+      },
+      "mBio": {
+        "error": null,
+        "found": 3,
+        "new": 3
+      }
+    },
+    "timestamp": "2026-12-06T22:19:57Z",
     "windowDays": 8
   }
 ]
